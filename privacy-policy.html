@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Pik-A-Spot</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f9f9f9;
+      color: #1a1a1a;
+      line-height: 1.7;
+      padding: 0 16px 64px;
+    }
+
+    header {
+      background: #4CAF50;
+      color: #fff;
+      padding: 40px 24px 32px;
+      text-align: center;
+      margin: 0 -16px 40px;
+    }
+
+    header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.5px; }
+    header p  { margin-top: 8px; opacity: 0.85; font-size: 0.95rem; }
+
+    .container { max-width: 760px; margin: 0 auto; }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #2e7d32;
+      margin: 36px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #c8e6c9;
+    }
+
+    p  { margin-bottom: 12px; }
+    ul { margin: 8px 0 12px 20px; }
+    li { margin-bottom: 6px; }
+
+    .effective-date {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 28px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin: 12px 0;
+    }
+
+    .card strong { display: block; margin-bottom: 4px; color: #1a1a1a; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin: 12px 0;
+    }
+
+    th {
+      background: #e8f5e9;
+      color: #2e7d32;
+      text-align: left;
+      padding: 10px 12px;
+      font-weight: 600;
+    }
+
+    td { padding: 10px 12px; border-bottom: 1px solid #f0f0f0; vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+
+    a { color: #2e7d32; text-decoration: underline; }
+
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85rem;
+      color: #666;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Pik-A-Spot</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<div class="container">
+
+  <span class="effective-date">Effective date: March 2, 2026</span>
+
+  <p>
+    GoldenK Tech ("we," "our," or "us") built <strong>Pik-A-Spot</strong> as a free mobile application.
+    This page informs you of our policies regarding the collection, use, and disclosure of information
+    when you use our app and the choices you have associated with that information.
+  </p>
+
+  <p>
+    We take your privacy seriously. Pik-A-Spot is designed to be <strong>fully anonymous</strong> — we do
+    not require you to create an account, and we do not collect your name, email address, or any other
+    personally identifying information.
+  </p>
+
+  <!-- ── 1. Information We Collect ──────────────────────────────────────────── -->
+  <h2>1. Information We Collect</h2>
+
+  <h3 style="margin:16px 0 8px; font-size:1rem; color:#333;">a) Location Data</h3>
+  <p>
+    When you use Pik-A-Spot, we request permission to access your device's approximate or precise
+    location. This is used exclusively to find restaurants near you. Location data is:
+  </p>
+  <ul>
+    <li>Sent to our backend only at the moment you complete a swipe session</li>
+    <li>Used to query a restaurant search API (Foursquare)</li>
+    <li>Never stored in a database linked to your identity</li>
+    <li>Never shared with advertisers or third parties for targeting purposes</li>
+  </ul>
+  <p>
+    If you deny location permission, you may enter a zip code in Settings as a fallback.
+    That zip code is stored only on your device.
+  </p>
+
+  <h3 style="margin:16px 0 8px; font-size:1rem; color:#333;">b) Device Identifier</h3>
+  <p>
+    We generate a random, anonymous device identifier and store it locally on your device using
+    encrypted secure storage. This identifier is sent to our backend solely to enforce a <em>burst
+    rate limit</em> (3 sessions per 5 minutes) that prevents automated abuse and controls costs.
+    It is not linked to your identity, not shared with third parties, and is stored on our servers
+    only as an anonymous session log that auto-expires.
+  </p>
+
+  <h3 style="margin:16px 0 8px; font-size:1rem; color:#333;">c) Usage and Analytics Data</h3>
+  <p>
+    We use <strong>Google Firebase Analytics</strong> to collect anonymous app-usage data, including:
+  </p>
+  <ul>
+    <li>Which screens you visit and how long you use the app</li>
+    <li>Swipe actions (right/left) — counted as aggregate events, not linked to individual images or your identity</li>
+    <li>App session start and end events</li>
+    <li>Crash reports via Firebase Crashlytics</li>
+    <li>Performance traces via Firebase Performance Monitoring</li>
+  </ul>
+  <p>
+    This data is collected in aggregate and anonymized. We use it to improve app stability and
+    understand general usage patterns. Firebase is operated by Google LLC.
+    See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a>.
+  </p>
+
+  <h3 style="margin:16px 0 8px; font-size:1rem; color:#333;">d) Advertising Data (AdMob)</h3>
+  <p>
+    Pik-A-Spot displays ads served by <strong>Google AdMob</strong>. AdMob may collect and use your
+    device's advertising identifier (GAID on Android, IDFA on iOS) and other non-personal signals
+    (device type, general location) to serve relevant ads. We do not control this data collection.
+  </p>
+  <p>
+    You can opt out of interest-based advertising in your device settings:
+  </p>
+  <ul>
+    <li><strong>Android:</strong> Settings → Google → Ads → Opt out of Ads Personalization</li>
+    <li><strong>iOS:</strong> Settings → Privacy & Security → Tracking → disable ad tracking</li>
+  </ul>
+  <p>
+    See <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Policy</a>.
+  </p>
+
+  <!-- ── 2. Information We Do Not Collect ───────────────────────────────────── -->
+  <h2>2. Information We Do Not Collect</h2>
+  <p>We do <strong>not</strong> collect:</p>
+  <ul>
+    <li>Your name, email address, phone number, or any account credentials</li>
+    <li>Photos, camera, or microphone access</li>
+    <li>Contacts, calendar, or files on your device</li>
+    <li>Precise GPS coordinates stored in our database</li>
+    <li>Payment information of any kind</li>
+  </ul>
+
+  <!-- ── 3. How We Use Information ──────────────────────────────────────────── -->
+  <h2>3. How We Use Information</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Data</th>
+        <th>How it is used</th>
+        <th>Retained?</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Location (lat/lng)</td>
+        <td>Query nearby restaurants via Foursquare API</td>
+        <td>Not stored</td>
+      </tr>
+      <tr>
+        <td>Zip code</td>
+        <td>Fallback location — geocoded to coordinates locally</td>
+        <td>On-device only</td>
+      </tr>
+      <tr>
+        <td>Anonymous device ID</td>
+        <td>Enforce burst rate limit (3 sessions / 5 min)</td>
+        <td>Anonymized session log; auto-expires</td>
+      </tr>
+      <tr>
+        <td>Firebase Analytics events</td>
+        <td>Understand usage, improve stability</td>
+        <td>Retained by Google per their policy</td>
+      </tr>
+      <tr>
+        <td>Crash logs (Crashlytics)</td>
+        <td>Debug and fix app crashes</td>
+        <td>Retained by Google per their policy</td>
+      </tr>
+      <tr>
+        <td>Ad identifier (GAID/IDFA)</td>
+        <td>Serve ads via AdMob</td>
+        <td>Managed by Google</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ── 4. Third-Party Services ────────────────────────────────────────────── -->
+  <h2>4. Third-Party Services</h2>
+  <p>
+    Pik-A-Spot relies on the following third-party services, each with their own privacy policies:
+  </p>
+
+  <div class="card">
+    <strong>Supabase</strong>
+    Our backend database and serverless functions platform. Anonymous session rate-limit records and
+    food image metadata are stored here. No personal data is stored.
+    <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a>
+  </div>
+
+  <div class="card">
+    <strong>Foursquare Places API</strong>
+    Restaurant search API. We send your current coordinates and search terms to Foursquare to retrieve
+    nearby restaurant results. Foursquare may log API requests per their own policies.
+    <a href="https://foursquare.com/legal/privacy/" target="_blank" rel="noopener">foursquare.com/legal/privacy</a>
+  </div>
+
+  <div class="card">
+    <strong>Google Firebase (Analytics, Crashlytics, Performance)</strong>
+    Anonymous usage analytics and crash reporting provided by Google LLC.
+    <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>
+  </div>
+
+  <div class="card">
+    <strong>Google AdMob</strong>
+    In-app advertising provided by Google LLC. Subject to Google's data practices.
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+  </div>
+
+  <!-- ── 5. Data Security ────────────────────────────────────────────────────── -->
+  <h2>5. Data Security</h2>
+  <p>
+    We use commercially reasonable technical measures to protect the information we handle.
+    The anonymous device identifier is stored using encrypted secure storage on your device.
+    All communication between the app and our backend is encrypted in transit via HTTPS/TLS.
+  </p>
+  <p>
+    No method of electronic storage or transmission is 100% secure. We cannot guarantee absolute security,
+    but we minimise risk by collecting only the minimum data necessary to operate the app.
+  </p>
+
+  <!-- ── 6. Children's Privacy ──────────────────────────────────────────────── -->
+  <h2>6. Children's Privacy</h2>
+  <p>
+    Pik-A-Spot is not directed to children under the age of 13. We do not knowingly collect any
+    personally identifiable information from children. If you are a parent or guardian and believe
+    your child has provided us with information, please contact us and we will take steps to delete it.
+  </p>
+
+  <!-- ── 7. Your Rights and Choices ────────────────────────────────────────── -->
+  <h2>7. Your Rights and Choices</h2>
+  <ul>
+    <li>
+      <strong>Location access:</strong> You can revoke location permission at any time in your device
+      settings. The app will fall back to zip code mode.
+    </li>
+    <li>
+      <strong>Ad personalization:</strong> Opt out via your device's ad settings (see Section 1d above).
+    </li>
+    <li>
+      <strong>Analytics opt-out:</strong> Firebase Analytics can be limited via your device's
+      "Limit Ad Tracking" or "Opt out of Ads Personalization" setting.
+    </li>
+    <li>
+      <strong>Favorites and settings:</strong> All locally stored favorites and settings (zip code,
+      like limit, dietary filters) can be cleared from the Settings screen inside the app.
+    </li>
+    <li>
+      <strong>Data deletion:</strong> Since we hold no personal data linked to your identity, there
+      is nothing to delete on our end. Anonymous session rate-limit records expire automatically.
+      To request deletion of any data, contact us at the address below.
+    </li>
+  </ul>
+
+  <!-- ── 8. Changes to This Policy ─────────────────────────────────────────── -->
+  <h2>8. Changes to This Privacy Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time. We will notify you of any changes by posting
+    the new policy on this page and updating the effective date at the top. Changes are effective
+    immediately upon posting. We encourage you to review this policy periodically.
+  </p>
+
+  <!-- ── 9. Contact ──────────────────────────────────────────────────────────── -->
+  <h2>9. Contact Us</h2>
+  <p>
+    If you have any questions or concerns about this Privacy Policy or our data practices, please
+    contact us:
+  </p>
+  <div class="card">
+    <strong>GoldenK Tech</strong>
+    Email: <a href="mailto:support@goldenktech.org">support@goldenktech.org</a>
+  </div>
+
+  <footer>
+    &copy; 2026 GoldenK Tech &mdash; Pik-A-Spot Privacy Policy
+  </footer>
+
+</div>
+</body>
+</html>
